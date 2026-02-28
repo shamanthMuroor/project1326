@@ -1,0 +1,74 @@
+[
+  {
+    "vehicle_id": "VIN-DE-001",
+    "vin": "WPOZZZ99ZTS392124",
+    "make": "Porsche",
+    "model": "911 Carrera S",
+    "year": 2023,
+    "engine_code": "MA1.01",
+    "engine_displacement_cc": 2981,
+    "cylinder_count": 6,
+    "fuel_type": "gasoline",
+    "transmission": "PDK 8-speed",
+    "odometer_km": 12450.0,
+    "nominal_signals": {
+      "engine_rpm_idle": 800,
+      "coolant_temp_operating_c": 87,
+      "battery_voltage_charging_v": 14.2,
+      "lambda_stoich_v": 0.45
+    },
+    "can_bus_config": {
+      "bitrate": 500000,
+      "standard": "CAN 2.0B",
+      "frame_type": "11-bit"
+    }
+  },
+  {
+    "vehicle_id": "VIN-DE-002",
+    "vin": "WDD2050421R123456",
+    "make": "Mercedes-Benz",
+    "model": "E 400 d",
+    "year": 2022,
+    "engine_code": "OM656",
+    "engine_displacement_cc": 2925,
+    "cylinder_count": 6,
+    "fuel_type": "diesel",
+    "transmission": "9G-Tronic",
+    "odometer_km": 34210.0,
+    "nominal_signals": {
+      "engine_rpm_idle": 650,
+      "coolant_temp_operating_c": 90,
+      "battery_voltage_charging_v": 14.1,
+      "boost_pressure_nominal_kpa": 180
+    },
+    "can_bus_config": {
+      "bitrate": 500000,
+      "standard": "CAN 2.0B",
+      "frame_type": "11-bit"
+    }
+  },
+  {
+    "vehicle_id": "VIN-DE-003",
+    "vin": "WAUZZZ4G8EN012345",
+    "make": "Audi",
+    "model": "A6 45 TFSI",
+    "year": 2021,
+    "engine_code": "DECA",
+    "engine_displacement_cc": 1984,
+    "cylinder_count": 4,
+    "fuel_type": "gasoline",
+    "transmission": "S-tronic 7-speed",
+    "odometer_km": 58900.0,
+    "nominal_signals": {
+      "engine_rpm_idle": 760,
+      "coolant_temp_operating_c": 90,
+      "battery_voltage_charging_v": 14.0,
+      "lambda_stoich_v": 0.45
+    },
+    "can_bus_config": {
+      "bitrate": 500000,
+      "standard": "CAN 2.0B",
+      "frame_type": "11-bit"
+    }
+  }
+]
