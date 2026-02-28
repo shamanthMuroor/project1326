@@ -1,0 +1,365 @@
+[
+  {
+    "code": "P0100",
+    "description": "Mass or Volume Air Flow Circuit Malfunction",
+    "subsystem": "Engine",
+    "severity": "medium",
+    "possible_causes": [
+      "Faulty MAF sensor",
+      "Dirty or contaminated MAF sensor",
+      "Open or shorted MAF sensor wiring harness",
+      "Air leaks between MAF sensor and throttle body"
+    ],
+    "recommended_actions": [
+      "Inspect and clean MAF sensor",
+      "Check MAF sensor wiring and connector",
+      "Check for air leaks in intake system",
+      "Replace MAF sensor if faulty"
+    ]
+  },
+  {
+    "code": "P0101",
+    "description": "Mass or Volume Air Flow Circuit Range/Performance Problem",
+    "subsystem": "Engine",
+    "severity": "medium",
+    "possible_causes": [
+      "Dirty MAF sensor",
+      "Intake air leak",
+      "Exhaust leak before O2 sensor",
+      "Low fuel pressure"
+    ],
+    "recommended_actions": [
+      "Clean MAF sensor with MAF cleaner spray",
+      "Inspect intake boot for cracks",
+      "Check fuel pressure",
+      "Inspect air filter"
+    ]
+  },
+  {
+    "code": "P0128",
+    "description": "Coolant Temperature Below Thermostat Regulating Temperature",
+    "subsystem": "Engine",
+    "severity": "low",
+    "possible_causes": [
+      "Thermostat stuck open or slow to close",
+      "Faulty engine coolant temperature sensor",
+      "Low coolant level"
+    ],
+    "recommended_actions": [
+      "Replace thermostat",
+      "Check coolant level and condition",
+      "Inspect ECT sensor and wiring"
+    ]
+  },
+  {
+    "code": "P0171",
+    "description": "System Too Lean (Bank 1)",
+    "subsystem": "Emissions",
+    "severity": "medium",
+    "possible_causes": [
+      "Vacuum or air leak downstream of MAF sensor",
+      "Low fuel pressure or weak fuel injectors",
+      "Faulty oxygen sensor",
+      "Dirty or faulty MAF sensor",
+      "Faulty EGR valve stuck open"
+    ],
+    "recommended_actions": [
+      "Check for vacuum leaks using smoke machine",
+      "Test fuel pressure and injector flow",
+      "Inspect and test upstream O2 sensor",
+      "Clean or replace MAF sensor",
+      "Test EGR valve operation"
+    ]
+  },
+  {
+    "code": "P0172",
+    "description": "System Too Rich (Bank 1)",
+    "subsystem": "Emissions",
+    "severity": "medium",
+    "possible_causes": [
+      "Leaking or stuck open fuel injector",
+      "High fuel pressure",
+      "Faulty coolant temperature sensor (reads too cold)",
+      "Faulty MAP sensor",
+      "Restricted air filter"
+    ],
+    "recommended_actions": [
+      "Test fuel injectors for leakage",
+      "Check fuel pressure regulator",
+      "Verify ECT sensor accuracy",
+      "Replace air filter",
+      "Inspect MAP/BARO sensor"
+    ]
+  },
+  {
+    "code": "P0300",
+    "description": "Random/Multiple Cylinder Misfire Detected",
+    "subsystem": "Engine",
+    "severity": "critical",
+    "possible_causes": [
+      "Faulty spark plugs or ignition coils",
+      "Fuel delivery issues (low pressure, injector fault)",
+      "Vacuum leaks",
+      "Low engine compression",
+      "Faulty crankshaft position sensor",
+      "EGR valve malfunction"
+    ],
+    "recommended_actions": [
+      "Inspect and replace spark plugs",
+      "Test ignition coils individually",
+      "Perform compression test",
+      "Check fuel injectors and fuel pressure",
+      "Inspect intake manifold for vacuum leaks",
+      "Do not drive — risk of catalytic converter damage"
+    ]
+  },
+  {
+    "code": "P0301",
+    "description": "Cylinder 1 Misfire Detected",
+    "subsystem": "Engine",
+    "severity": "high",
+    "possible_causes": [
+      "Faulty spark plug in cylinder 1",
+      "Faulty ignition coil on cylinder 1",
+      "Low fuel pressure",
+      "Low compression in cylinder 1"
+    ],
+    "recommended_actions": [
+      "Replace spark plug on cylinder 1",
+      "Swap ignition coil with adjacent cylinder to confirm fault",
+      "Perform compression test on cylinder 1",
+      "Check fuel injector on cylinder 1"
+    ]
+  },
+  {
+    "code": "P0401",
+    "description": "Insufficient EGR Flow",
+    "subsystem": "Emissions",
+    "severity": "low",
+    "possible_causes": [
+      "EGR valve stuck closed or clogged",
+      "Blocked EGR passages",
+      "Faulty EGR differential pressure sensor",
+      "Faulty EGR temperature sensor"
+    ],
+    "recommended_actions": [
+      "Inspect and clean EGR valve",
+      "Check EGR differential pressure sensor",
+      "Inspect EGR passages for carbon buildup",
+      "Replace EGR valve if mechanically faulty"
+    ]
+  },
+  {
+    "code": "P0420",
+    "description": "Catalyst System Efficiency Below Threshold (Bank 1)",
+    "subsystem": "Emissions",
+    "severity": "high",
+    "possible_causes": [
+      "Faulty catalytic converter",
+      "Faulty downstream O2 sensor",
+      "Engine misfire damaging catalyst",
+      "Rich running condition contaminating catalyst",
+      "Exhaust leaks near O2 sensors"
+    ],
+    "recommended_actions": [
+      "Inspect catalytic converter for physical damage",
+      "Test downstream O2 sensor response",
+      "Check for active misfires before condemning catalyst",
+      "Inspect exhaust system for leaks",
+      "Replace catalytic converter if confirmed faulty"
+    ]
+  },
+  {
+    "code": "P0500",
+    "description": "Vehicle Speed Sensor Malfunction",
+    "subsystem": "Chassis",
+    "severity": "medium",
+    "possible_causes": [
+      "Faulty vehicle speed sensor (VSS)",
+      "Open or shorted VSS wiring",
+      "Damaged reluctor wheel",
+      "Faulty PCM"
+    ],
+    "recommended_actions": [
+      "Inspect VSS and wiring harness",
+      "Check reluctor wheel for damage",
+      "Test VSS signal with oscilloscope",
+      "Verify PCM power and grounds"
+    ]
+  },
+  {
+    "code": "P0562",
+    "description": "System Voltage Low",
+    "subsystem": "Electrical",
+    "severity": "high",
+    "possible_causes": [
+      "Weak or failing battery",
+      "Failing alternator",
+      "High resistance in battery cables",
+      "Excessive parasitic draw"
+    ],
+    "recommended_actions": [
+      "Battery load test",
+      "Alternator output test (should be 13.5-14.8V running)",
+      "Inspect and clean battery terminals",
+      "Perform parasitic draw test"
+    ]
+  },
+  {
+    "code": "P0600",
+    "description": "Serial Communication Link Malfunction",
+    "subsystem": "Electrical",
+    "severity": "high",
+    "possible_causes": [
+      "CAN bus communication fault",
+      "Faulty PCM/ECU",
+      "Wiring harness damage",
+      "Loose ground connections"
+    ],
+    "recommended_actions": [
+      "Scan all modules for additional DTCs",
+      "Inspect CAN bus wiring (120Ω termination resistors)",
+      "Check power and ground supply to PCM",
+      "Verify network topology with oscilloscope"
+    ]
+  },
+  {
+    "code": "C0031",
+    "description": "Left Front Wheel Speed Sensor Circuit",
+    "subsystem": "Chassis",
+    "severity": "high",
+    "possible_causes": [
+      "Faulty wheel speed sensor",
+      "Damaged sensor wiring (common near caliper area)",
+      "Damaged reluctor ring",
+      "Wheel bearing play affecting air gap"
+    ],
+    "recommended_actions": [
+      "Inspect wheel speed sensor and wiring at LF corner",
+      "Check reluctor ring for damage or contamination",
+      "Measure wheel bearing play",
+      "Test sensor output with oscilloscope at slow roll"
+    ]
+  },
+  {
+    "code": "C1234",
+    "description": "Wheel Speed Sensor RF Input Signal Missing",
+    "subsystem": "Chassis",
+    "severity": "high",
+    "possible_causes": [
+      "Open circuit in RF wheel speed sensor wiring",
+      "Faulty RF wheel speed sensor",
+      "Damaged tone ring"
+    ],
+    "recommended_actions": [
+      "Inspect RF wheel speed sensor circuit",
+      "Replace sensor if open circuit confirmed",
+      "Inspect tone/reluctor ring"
+    ]
+  },
+  {
+    "code": "B0100",
+    "description": "Driver Frontal Stage 1 Deployment Loop Resistance Low",
+    "subsystem": "Electrical",
+    "severity": "critical",
+    "possible_causes": [
+      "Short circuit in driver airbag circuit",
+      "Damaged clockspring",
+      "Faulty SRS control module"
+    ],
+    "recommended_actions": [
+      "Do not attempt to repair without SRS-specific training and tools",
+      "Disable SRS system before diagnosis",
+      "Inspect clockspring connector",
+      "Consult OEM SRS service procedures strictly"
+    ]
+  },
+  {
+    "code": "U0100",
+    "description": "Lost Communication With ECM/PCM",
+    "subsystem": "Electrical",
+    "severity": "critical",
+    "possible_causes": [
+      "ECM/PCM power or ground failure",
+      "CAN bus open or short circuit",
+      "Faulty ECM/PCM",
+      "Blown fuse in ECM power supply circuit"
+    ],
+    "recommended_actions": [
+      "Check ECM fuses and relays",
+      "Verify CAN bus continuity (Hi/Lo lines)",
+      "Inspect ECM connector for corrosion",
+      "Check 120Ω CAN termination resistors"
+    ]
+  },
+  {
+    "code": "P0700",
+    "description": "Transmission Control System Malfunction",
+    "subsystem": "Transmission",
+    "severity": "high",
+    "possible_causes": [
+      "Internal transmission fault",
+      "Low transmission fluid",
+      "Faulty transmission solenoids",
+      "Transmission range sensor fault"
+    ],
+    "recommended_actions": [
+      "Check transmission fluid level and condition",
+      "Retrieve TCM-specific DTCs for detailed fault",
+      "Inspect transmission solenoids",
+      "Check transmission wiring harness"
+    ]
+  },
+  {
+    "code": "P0715",
+    "description": "Input/Turbine Speed Sensor Circuit Malfunction",
+    "subsystem": "Transmission",
+    "severity": "medium",
+    "possible_causes": [
+      "Faulty input shaft speed sensor",
+      "Open or shorted sensor wiring",
+      "Damaged reluctor wheel on input shaft",
+      "Contaminated transmission fluid"
+    ],
+    "recommended_actions": [
+      "Inspect input speed sensor and wiring",
+      "Check transmission fluid condition",
+      "Inspect reluctor wheel via fluid drain plug area",
+      "Replace sensor if open circuit confirmed"
+    ]
+  },
+  {
+    "code": "P0850",
+    "description": "Park/Neutral Position Switch Input Circuit",
+    "subsystem": "Transmission",
+    "severity": "low",
+    "possible_causes": [
+      "Misadjusted or faulty neutral safety switch",
+      "Wiring fault to switch",
+      "Faulty TCM input circuit"
+    ],
+    "recommended_actions": [
+      "Check and adjust neutral safety switch",
+      "Inspect switch wiring and connector",
+      "Verify switch operation with multimeter"
+    ]
+  },
+  {
+    "code": "P0A0F",
+    "description": "Drive Motor A Temperature Too High",
+    "subsystem": "Electrical",
+    "severity": "critical",
+    "possible_causes": [
+      "Cooling system failure for drive motor",
+      "Blocked coolant passages",
+      "Faulty coolant pump",
+      "Excessive load / driving conditions"
+    ],
+    "recommended_actions": [
+      "Check hybrid/EV cooling system fluid level",
+      "Inspect electric coolant pump operation",
+      "Allow motor to cool before restart",
+      "Contact dealer for high-voltage system inspection"
+    ]
+  }
+]
